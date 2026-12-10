@@ -37,7 +37,7 @@ export function NovaCalendarsPage() {
           Calendars
         </h1>
         <p className="type-body-sm text-on-surface-variant">
-          Browse and subscribe to event calendars.
+          Browse event calendars.
         </p>
       </div>
 

@@ -1,4 +1,3 @@
-import { headers } from "next/headers";
 import ClientProviders from "@/providers/ClientProviders";
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
@@ -46,17 +45,17 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
-      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
-      { url: "/favicon.ico", type: "image/x-icon" },
+      { url: "/miTi/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      { url: "/miTi/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/miTi/favicon.ico", type: "image/x-icon" },
     ],
-    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+    apple: [{ url: "/miTi/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
     other: [
-      { url: "/android-chrome-192x192.png", sizes: "192x192", type: "image/png" },
-      { url: "/android-chrome-512x512.png", sizes: "512x512", type: "image/png" },
+      { url: "/miTi/android-chrome-192x192.png", sizes: "192x192", type: "image/png" },
+      { url: "/miTi/android-chrome-512x512.png", sizes: "512x512", type: "image/png" },
     ],
   },
-  manifest: "/site.webmanifest",
+  manifest: "/miTi/site.webmanifest",
   appleWebApp: {
     capable: true,
     title: "miTi",
@@ -71,17 +70,14 @@ export const viewport: Viewport = {
   ],
 };
 
-export default async function RootLayout({
+export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const headersList = await headers();
-  const langHeader = headersList.get("x-lang") || "en";
-
   return (
     <html
-      lang={langHeader}
+      lang="en"
       className={cn(geist.variable)}
       data-theme="dark"
       suppressHydrationWarning
@@ -96,7 +92,7 @@ export default async function RootLayout({
         )}
       </head>
       <body suppressHydrationWarning>
-        <ClientProviders serverLang={langHeader}>
+        <ClientProviders serverLang="en">
           <NovaShell>{children}</NovaShell>
         </ClientProviders>
       </body>

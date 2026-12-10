@@ -247,7 +247,7 @@ export function NovaEventDetail({ eventId }: { eventId: string }) {
                     {hashtags.slice(0, 4).map((tag) => (
                       <Link
                         key={tag}
-                        href={`/tag/${encodeURIComponent(tag.toLowerCase())}`}
+                        href={`/tag?name=${encodeURIComponent(tag.toLowerCase())}`}
                         className="px-3 py-1 rounded-full bg-surface-high text-on-surface-variant type-label-sm transition-colors hover:text-on-surface hover:underline"
                       >
                         {tag}

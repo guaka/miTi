@@ -65,7 +65,7 @@ export function NovaCreateCalendarPage() {
         },
         isEdit ? existing ?? undefined : undefined
       );
-      router.push(`/calendar/${naddr}`);
+      router.push(`/calendar?id=${naddr}`);
     } catch (err) {
       if (err instanceof LoginRequiredError) {
         setError("Log in to publish your calendar.");

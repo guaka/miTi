@@ -26,7 +26,7 @@ export function TopBar() {
           className="flex shrink-0 items-center gap-2 text-lg lg:text-xl font-bold text-primary tracking-tight"
         >
           <Image
-            src="/android-chrome-192x192.png"
+            src="/miTi/android-chrome-192x192.png"
             alt="miTi"
             width={32}
             height={32}

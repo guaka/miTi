@@ -31,7 +31,7 @@ import { MAP_THEME } from "./mapTheme";
 function eventHref(event: NDKEvent): string {
   try {
     const dTag = event.tags.find((t) => t[0] === "d")?.[1] || "";
-    return `/event/${nip19.naddrEncode({
+    return `/event?id=${nip19.naddrEncode({
       kind: event.kind ?? 31923,
       pubkey: event.pubkey,
       identifier: dTag,

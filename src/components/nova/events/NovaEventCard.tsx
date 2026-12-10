@@ -30,7 +30,7 @@ function getEventHref(event: NDKEvent): string {
       pubkey: event.pubkey,
       identifier: dTag,
     });
-    return `/event/${naddr}`;
+    return `/event?id=${naddr}`;
   } catch {
     return "#";
   }

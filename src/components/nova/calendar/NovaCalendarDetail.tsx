@@ -15,7 +15,6 @@ import { NovaEventHost } from "@/components/nova/event/NovaEventHost";
 import { useNovaCalendar } from "./useNovaCalendar";
 import { useCalendarMutations } from "./useCalendarMutations";
 import { NovaCalendarActions } from "./NovaCalendarActions";
-import { NovaCalendarIcs } from "./NovaCalendarIcs";
 
 type Filter = "approved" | "all";
 
@@ -112,12 +111,7 @@ export function NovaCalendarDetail({ calendarId }: { calendarId: string }) {
           <ArrowLeft size={18} />
           Back
         </button>
-        {calendar && (
-          <div className="flex items-center gap-2">
-            <NovaCalendarIcs calendar={calendar} />
-            {isOwner && <NovaCalendarActions calendar={calendar} />}
-          </div>
-        )}
+        {calendar && isOwner && <NovaCalendarActions calendar={calendar} />}
       </div>
 
       {/* Hero */}

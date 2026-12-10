@@ -20,7 +20,7 @@ export function getCalendarHref(calendar: NDKEvent): string {
       pubkey: calendar.pubkey,
       identifier: dTag,
     });
-    return `/calendar/${naddr}`;
+    return `/calendar?id=${naddr}`;
   } catch {
     return "#";
   }

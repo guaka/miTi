@@ -42,7 +42,7 @@ interface SpamRow {
 function eventHref(coordinate: string): string | null {
   const [kindRaw, pubkey, ...dParts] = coordinate.split(":");
   try {
-    return `/event/${nip19.naddrEncode({
+    return `/event?id=${nip19.naddrEncode({
       kind: Number(kindRaw),
       pubkey,
       identifier: dParts.join(":"),

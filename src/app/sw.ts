@@ -79,7 +79,7 @@ const serwist = new Serwist({
   fallbacks: {
     entries: [
       {
-        url: "/~offline",
+        url: "/miTi/~offline/",
         matcher: ({ request }) => request.destination === "document",
       },
     ],

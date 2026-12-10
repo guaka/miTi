@@ -111,7 +111,7 @@ export function NovaCreateEventPage() {
         references,
         calendarRefs: calendarRefs.map((r) => r.aTag),
       });
-      router.push(`/event/${naddr}`);
+      router.push(`/event?id=${naddr}`);
     } catch (err) {
       if (err instanceof LoginRequiredError) {
         setError("Log in to publish your event.");

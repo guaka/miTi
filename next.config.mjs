@@ -7,6 +7,10 @@ const __dirname = path.dirname(__filename);
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: "export",
+  basePath: "/miTi",
+  trailingSlash: true,
+  outputFileTracingRoot: __dirname,
   images: {
     // On Cloudflare, Next.js image optimization only works through Cloudflare
     // Images (a paid product). miTi uses `next/image` solely for the static
